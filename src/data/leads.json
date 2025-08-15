@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "1",
+    "name": "Murilo Monteiro",
+    "company": "da Rocha Martins e Filhos",
+    "email": "brunacosta@santos.br",
+    "source": "LinkedIn",
+    "score": 97,
+    "status": "Lost"
+  },
+  {
+    "id": "2",
+    "name": "Isabel Correia",
+    "company": "Vieira",
+    "email": "ana-luiza85@teixeira.br",
+    "source": "LinkedIn",
+    "score": 62,
+    "status": "Contacted"
+  },
+  {
+    "id": "3",
+    "name": "Levi Alves",
+    "company": "Almeida",
+    "email": "thales91@bol.com.br",
+    "source": "Email Campaign",
+    "score": 100,
+    "status": "Qualified"
+  },
+  {
+    "id": "4",
+    "name": "Esther das Neves",
+    "company": "Freitas",
+    "email": "mendesrafael@yahoo.com.br",
+    "source": "Website",
+    "score": 60,
+    "status": "Qualified"
+  },
+  {
+    "id": "5",
+    "name": "Dr. Luigi Moreira",
+    "company": "Santos S/A",
+    "email": "dfarias@costela.com",
+    "source": "LinkedIn",
+    "score": 89,
+    "status": "Lost"
+  },
+  {
+    "id": "6",
+    "name": "Ana Julia Castro",
+    "company": "Monteiro",
+    "email": "emanuelly36@yahoo.com.br",
+    "source": "Website",
+    "score": 89,
+    "status": "Lost"
+  },
+  {
+    "id": "7",
+    "name": "Pedro Miguel Dias",
+    "company": "Lopes",
+    "email": "ceciliaoliveira@jesus.br",
+    "source": "Website",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": "8",
+    "name": "Vitor Hugo Jesus",
+    "company": "Martins",
+    "email": "ymonteiro@yahoo.com.br",
+    "source": "Email Campaign",
+    "score": 94,
+    "status": "New"
+  },
+  {
+    "id": "9",
+    "name": "Alícia Freitas",
+    "company": "Cunha Teixeira - EI",
+    "email": "antonioda-mata@uol.com.br",
+    "source": "Trade Show",
+    "score": 92,
+    "status": "Lost"
+  },
+  {
+    "id": "10",
+    "name": "Maria Vitória Oliveira",
+    "company": "da Cruz",
+    "email": "sarahcaldeira@ig.com.br",
+    "source": "LinkedIn",
+    "score": 90,
+    "status": "Qualified"
+  },
+  {
+    "id": "11",
+    "name": "Agatha Duarte",
+    "company": "Gonçalves",
+    "email": "leandro18@freitas.net",
+    "source": "Referral",
+    "score": 86,
+    "status": "New"
+  },
+  {
+    "id": "12",
+    "name": "Elisa Freitas",
+    "company": "da Cunha",
+    "email": "tcunha@uol.com.br",
+    "source": "Email Campaign",
+    "score": 76,
+    "status": "Qualified"
+  },
+  {
+    "id": "13",
+    "name": "Bárbara Moraes",
+    "company": "da Rocha",
+    "email": "marceloaraujo@cardoso.br",
+    "source": "Google Ads",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": "14",
+    "name": "Sr. Pedro Campos",
+    "company": "Rodrigues - ME",
+    "email": "enogueira@hotmail.com",
+    "source": "Trade Show",
+    "score": 98,
+    "status": "Lost"
+  },
+  {
+    "id": "15",
+    "name": "Daniel Campos",
+    "company": "da Luz das Neves - ME",
+    "email": "pauloalves@farias.br",
+    "source": "LinkedIn",
+    "score": 90,
+    "status": "Contacted"
+  },
+  {
+    "id": "16",
+    "name": "Dr. Raul Souza",
+    "company": "Duarte",
+    "email": "luiz-fernandogomes@uol.com.br",
+    "source": "LinkedIn",
+    "score": 88,
+    "status": "New"
+  },
+  {
+    "id": "17",
+    "name": "Cauê Monteiro",
+    "company": "Viana - ME",
+    "email": "mmoreira@melo.br",
+    "source": "Website",
+    "score": 72,
+    "status": "New"
+  },
+  {
+    "id": "18",
+    "name": "Sr. Luigi Lopes",
+    "company": "Dias - ME",
+    "email": "joao-miguelbarros@uol.com.br",
+    "source": "Website",
+    "score": 88,
+    "status": "New"
+  },
+  {
+    "id": "19",
+    "name": "Isaac Pinto",
+    "company": "Nunes Rezende S/A",
+    "email": "ninapeixoto@cardoso.com",
+    "source": "Referral",
+    "score": 73,
+    "status": "Lost"
+  },
+  {
+    "id": "20",
+    "name": "Mariana Vieira",
+    "company": "Ramos da Rosa e Filhos",
+    "email": "ynunes@yahoo.com.br",
+    "source": "Referral",
+    "score": 65,
+    "status": "New"
+  },
+  {
+    "id": "21",
+    "name": "Maria Cecília Campos",
+    "company": "da Costa S.A.",
+    "email": "vicentemoraes@ig.com.br",
+    "source": "Trade Show",
+    "score": 71,
+    "status": "Contacted"
+  },
+  {
+    "id": "22",
+    "name": "Pietro Santos",
+    "company": "da Mata",
+    "email": "vitor-hugo93@pereira.net",
+    "source": "Referral",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": "23",
+    "name": "Sr. Vitor Gabriel Moraes",
+    "company": "Cunha S/A",
+    "email": "fogacanicolas@hotmail.com",
+    "source": "Website",
+    "score": 67,
+    "status": "Qualified"
+  },
+  {
+    "id": "24",
+    "name": "Julia Moura",
+    "company": "Pires",
+    "email": "aragaobianca@hotmail.com",
+    "source": "LinkedIn",
+    "score": 65,
+    "status": "Contacted"
+  },
+  {
+    "id": "25",
+    "name": "Sr. Fernando Santos",
+    "company": "Ribeiro",
+    "email": "cdas-neves@ig.com.br",
+    "source": "Website",
+    "score": 71,
+    "status": "Qualified"
+  },
+  {
+    "id": "26",
+    "name": "Felipe Santos",
+    "company": "Ferreira",
+    "email": "kamillyfernandes@araujo.com",
+    "source": "Email Campaign",
+    "score": 71,
+    "status": "Lost"
+  },
+  {
+    "id": "27",
+    "name": "Sr. Vitor Cardoso",
+    "company": "Rodrigues Sales e Filhos",
+    "email": "coliveira@bol.com.br",
+    "source": "Referral",
+    "score": 91,
+    "status": "Qualified"
+  },
+  {
+    "id": "28",
+    "name": "Sra. Lorena Almeida",
+    "company": "da Costa Silva S.A.",
+    "email": "gustavo92@gmail.com",
+    "source": "Trade Show",
+    "score": 73,
+    "status": "Qualified"
+  },
+  {
+    "id": "29",
+    "name": "Davi Lucca Moraes",
+    "company": "da Mata - ME",
+    "email": "zsilva@cardoso.br",
+    "source": "Referral",
+    "score": 88,
+    "status": "Qualified"
+  },
+  {
+    "id": "30",
+    "name": "Matheus Caldeira",
+    "company": "Duarte Almeida e Filhos",
+    "email": "fogacalucas-gabriel@ig.com.br",
+    "source": "Google Ads",
+    "score": 70,
+    "status": "Qualified"
+  },
+  {
+    "id": "31",
+    "name": "Melissa Oliveira",
+    "company": "Almeida",
+    "email": "tcaldeira@pinto.br",
+    "source": "Email Campaign",
+    "score": 69,
+    "status": "New"
+  },
+  {
+    "id": "32",
+    "name": "Emilly Martins",
+    "company": "da Cunha",
+    "email": "da-costamarcos-vinicius@yahoo.com.br",
+    "source": "LinkedIn",
+    "score": 72,
+    "status": "Contacted"
+  },
+  {
+    "id": "33",
+    "name": "Agatha Cardoso",
+    "company": "Ribeiro",
+    "email": "yporto@alves.br",
+    "source": "Trade Show",
+    "score": 66,
+    "status": "Contacted"
+  },
+  {
+    "id": "34",
+    "name": "Benjamin Carvalho",
+    "company": "Alves",
+    "email": "pedro-miguelgoncalves@novaes.net",
+    "source": "LinkedIn",
+    "score": 96,
+    "status": "Qualified"
+  },
+  {
+    "id": "35",
+    "name": "Sr. Pedro Lucas Pires",
+    "company": "Viana - ME",
+    "email": "ymartins@yahoo.com.br",
+    "source": "Trade Show",
+    "score": 96,
+    "status": "Contacted"
+  },
+  {
+    "id": "36",
+    "name": "Sr. Marcos Vinicius Fernandes",
+    "company": "Rodrigues Farias Ltda.",
+    "email": "goncalvesjulia@souza.net",
+    "source": "Google Ads",
+    "score": 82,
+    "status": "Lost"
+  },
+  {
+    "id": "37",
+    "name": "Sra. Isabelly Cardoso",
+    "company": "Cardoso S.A.",
+    "email": "costelalavinia@azevedo.br",
+    "source": "Referral",
+    "score": 72,
+    "status": "Lost"
+  },
+  {
+    "id": "38",
+    "name": "Sra. Gabrielly da Cunha",
+    "company": "Cardoso e Filhos",
+    "email": "benjamin56@barbosa.br",
+    "source": "Referral",
+    "score": 65,
+    "status": "Qualified"
+  },
+  {
+    "id": "39",
+    "name": "Mariane Cardoso",
+    "company": "da Luz Almeida S.A.",
+    "email": "lucas-gabrielramos@pires.br",
+    "source": "Website",
+    "score": 92,
+    "status": "New"
+  },
+  {
+    "id": "40",
+    "name": "Maria Eduarda Jesus",
+    "company": "Nunes Ltda.",
+    "email": "alanabarbosa@bol.com.br",
+    "source": "Google Ads",
+    "score": 96,
+    "status": "New"
+  },
+  {
+    "id": "41",
+    "name": "Evelyn Moreira",
+    "company": "Campos",
+    "email": "zcardoso@rezende.org",
+    "source": "Trade Show",
+    "score": 71,
+    "status": "New"
+  },
+  {
+    "id": "42",
+    "name": "Larissa Fernandes",
+    "company": "Ramos Teixeira Ltda.",
+    "email": "murilo74@uol.com.br",
+    "source": "Website",
+    "score": 69,
+    "status": "Lost"
+  },
+  {
+    "id": "43",
+    "name": "Srta. Elisa Teixeira",
+    "company": "da Conceição Sales - EI",
+    "email": "zda-mota@da.com",
+    "source": "Website",
+    "score": 85,
+    "status": "Lost"
+  },
+  {
+    "id": "44",
+    "name": "Eduardo Castro",
+    "company": "Barbosa da Costa S.A.",
+    "email": "ffarias@cardoso.br",
+    "source": "Referral",
+    "score": 80,
+    "status": "New"
+  },
+  {
+    "id": "45",
+    "name": "Dra. Marcela Moura",
+    "company": "Freitas e Filhos",
+    "email": "jaraujo@yahoo.com.br",
+    "source": "Referral",
+    "score": 77,
+    "status": "New"
+  },
+  {
+    "id": "46",
+    "name": "Dr. Luiz Miguel das Neves",
+    "company": "Pinto",
+    "email": "da-cruzvalentina@bol.com.br",
+    "source": "LinkedIn",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": "47",
+    "name": "Ian Alves",
+    "company": "Caldeira Cavalcanti S.A.",
+    "email": "paulonunes@ig.com.br",
+    "source": "Google Ads",
+    "score": 64,
+    "status": "Lost"
+  },
+  {
+    "id": "48",
+    "name": "Dr. Lorenzo da Paz",
+    "company": "Novaes",
+    "email": "xaragao@campos.net",
+    "source": "Google Ads",
+    "score": 63,
+    "status": "New"
+  },
+  {
+    "id": "49",
+    "name": "Lara Cavalcanti",
+    "company": "Carvalho",
+    "email": "monteiroana-julia@yahoo.com.br",
+    "source": "Trade Show",
+    "score": 79,
+    "status": "New"
+  },
+  {
+    "id": "50",
+    "name": "Gustavo da Paz",
+    "company": "Moura da Cruz S/A",
+    "email": "ccarvalho@uol.com.br",
+    "source": "Email Campaign",
+    "score": 66,
+    "status": "Lost"
+  },
+  {
+    "id": "51",
+    "name": "Stella Lima",
+    "company": "Lopes Gonçalves e Filhos",
+    "email": "rodriguestheo@hotmail.com",
+    "source": "Website",
+    "score": 90,
+    "status": "Contacted"
+  },
+  {
+    "id": "52",
+    "name": "Guilherme Caldeira",
+    "company": "da Cunha",
+    "email": "lbarros@martins.com",
+    "source": "Google Ads",
+    "score": 75,
+    "status": "Contacted"
+  },
+  {
+    "id": "53",
+    "name": "Luiza da Rocha",
+    "company": "da Paz - EI",
+    "email": "glopes@pereira.br",
+    "source": "Email Campaign",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": "54",
+    "name": "Srta. Luna Rezende",
+    "company": "da Rocha",
+    "email": "maria-eduardarocha@hotmail.com",
+    "source": "Email Campaign",
+    "score": 71,
+    "status": "Qualified"
+  },
+  {
+    "id": "55",
+    "name": "Dr. Cauê Fernandes",
+    "company": "Rocha Mendes - EI",
+    "email": "otavio59@uol.com.br",
+    "source": "LinkedIn",
+    "score": 96,
+    "status": "Lost"
+  },
+  {
+    "id": "56",
+    "name": "Gustavo Novaes",
+    "company": "Fogaça Ltda.",
+    "email": "fogacaalice@yahoo.com.br",
+    "source": "Referral",
+    "score": 66,
+    "status": "Contacted"
+  },
+  {
+    "id": "57",
+    "name": "Thiago Santos",
+    "company": "Carvalho",
+    "email": "livia34@gmail.com",
+    "source": "Google Ads",
+    "score": 66,
+    "status": "New"
+  },
+  {
+    "id": "58",
+    "name": "Helena Freitas",
+    "company": "Sales - ME",
+    "email": "oliveiracecilia@costa.br",
+    "source": "Referral",
+    "score": 69,
+    "status": "New"
+  },
+  {
+    "id": "59",
+    "name": "Dr. Ryan Lima",
+    "company": "Dias",
+    "email": "beatriz11@bol.com.br",
+    "source": "Trade Show",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": "60",
+    "name": "Luigi da Mata",
+    "company": "da Costa",
+    "email": "nataliacardoso@pereira.br",
+    "source": "Email Campaign",
+    "score": 99,
+    "status": "Contacted"
+  },
+  {
+    "id": "61",
+    "name": "Dra. Nina Moreira",
+    "company": "Oliveira Pinto S.A.",
+    "email": "sophia53@yahoo.com.br",
+    "source": "LinkedIn",
+    "score": 86,
+    "status": "Lost"
+  },
+  {
+    "id": "62",
+    "name": "Sr. Diogo Araújo",
+    "company": "da Paz",
+    "email": "jda-cunha@bol.com.br",
+    "source": "Website",
+    "score": 70,
+    "status": "Qualified"
+  },
+  {
+    "id": "63",
+    "name": "Marina Almeida",
+    "company": "Fernandes",
+    "email": "brunacorreia@yahoo.com.br",
+    "source": "Google Ads",
+    "score": 62,
+    "status": "Lost"
+  },
+  {
+    "id": "64",
+    "name": "Thiago Nunes",
+    "company": "Lopes",
+    "email": "ucunha@gmail.com",
+    "source": "LinkedIn",
+    "score": 83,
+    "status": "Lost"
+  },
+  {
+    "id": "65",
+    "name": "Anthony Rezende",
+    "company": "Gonçalves Duarte S.A.",
+    "email": "catarina08@hotmail.com",
+    "source": "Email Campaign",
+    "score": 86,
+    "status": "Contacted"
+  },
+  {
+    "id": "66",
+    "name": "Dra. Carolina Melo",
+    "company": "Cardoso Correia - ME",
+    "email": "eviana@hotmail.com",
+    "source": "Trade Show",
+    "score": 90,
+    "status": "New"
+  },
+  {
+    "id": "67",
+    "name": "Srta. Heloísa Freitas",
+    "company": "Rocha",
+    "email": "pereirajoao-pedro@gmail.com",
+    "source": "Website",
+    "score": 99,
+    "status": "Qualified"
+  },
+  {
+    "id": "68",
+    "name": "Danilo Peixoto",
+    "company": "Sales",
+    "email": "jazevedo@da.com",
+    "source": "LinkedIn",
+    "score": 60,
+    "status": "New"
+  },
+  {
+    "id": "69",
+    "name": "Murilo Pinto",
+    "company": "Lopes - EI",
+    "email": "heloisa76@nogueira.com",
+    "source": "LinkedIn",
+    "score": 60,
+    "status": "Lost"
+  },
+  {
+    "id": "70",
+    "name": "João da Luz",
+    "company": "Cardoso",
+    "email": "camila74@ig.com.br",
+    "source": "Google Ads",
+    "score": 65,
+    "status": "Contacted"
+  },
+  {
+    "id": "71",
+    "name": "Thomas da Rocha",
+    "company": "Lima S.A.",
+    "email": "lopesmilena@campos.net",
+    "source": "Referral",
+    "score": 81,
+    "status": "Contacted"
+  },
+  {
+    "id": "72",
+    "name": "Henrique Araújo",
+    "company": "Oliveira",
+    "email": "emanuella58@da.com",
+    "source": "Referral",
+    "score": 82,
+    "status": "Contacted"
+  },
+  {
+    "id": "73",
+    "name": "Manuela Correia",
+    "company": "da Paz",
+    "email": "brunaaragao@cunha.br",
+    "source": "Website",
+    "score": 62,
+    "status": "Lost"
+  },
+  {
+    "id": "74",
+    "name": "Luiz Henrique Ribeiro",
+    "company": "Silveira",
+    "email": "moraesdavi-lucca@gmail.com",
+    "source": "Email Campaign",
+    "score": 97,
+    "status": "Contacted"
+  },
+  {
+    "id": "75",
+    "name": "Ana Júlia Pereira",
+    "company": "da Costa",
+    "email": "alicecunha@gmail.com",
+    "source": "Trade Show",
+    "score": 97,
+    "status": "Qualified"
+  },
+  {
+    "id": "76",
+    "name": "Alexandre Costa",
+    "company": "Costela",
+    "email": "barbosaana-julia@cunha.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "Lost"
+  },
+  {
+    "id": "77",
+    "name": "Rodrigo Duarte",
+    "company": "da Cunha Mendes S.A.",
+    "email": "portolavinia@yahoo.com.br",
+    "source": "Referral",
+    "score": 95,
+    "status": "Contacted"
+  },
+  {
+    "id": "78",
+    "name": "Sophie Souza",
+    "company": "da Luz Pires e Filhos",
+    "email": "fernando98@azevedo.br",
+    "source": "Google Ads",
+    "score": 62,
+    "status": "Contacted"
+  },
+  {
+    "id": "79",
+    "name": "Maria Vitória Lopes",
+    "company": "Sales - ME",
+    "email": "jesusjulia@cardoso.com",
+    "source": "Website",
+    "score": 92,
+    "status": "New"
+  },
+  {
+    "id": "80",
+    "name": "Maria Fernanda Viana",
+    "company": "da Rocha",
+    "email": "milena67@gmail.com",
+    "source": "LinkedIn",
+    "score": 90,
+    "status": "Lost"
+  },
+  {
+    "id": "81",
+    "name": "Luigi Teixeira",
+    "company": "Moraes",
+    "email": "cunhaluiza@lopes.com",
+    "source": "Email Campaign",
+    "score": 83,
+    "status": "New"
+  },
+  {
+    "id": "82",
+    "name": "Elisa da Mata",
+    "company": "Cavalcanti S/A",
+    "email": "nicolaslopes@gmail.com",
+    "source": "Referral",
+    "score": 61,
+    "status": "Lost"
+  },
+  {
+    "id": "83",
+    "name": "Stella da Cruz",
+    "company": "da Rocha",
+    "email": "da-luzbreno@monteiro.org",
+    "source": "Google Ads",
+    "score": 97,
+    "status": "Lost"
+  },
+  {
+    "id": "84",
+    "name": "João Gabriel Correia",
+    "company": "Duarte Ltda.",
+    "email": "leticiateixeira@yahoo.com.br",
+    "source": "Email Campaign",
+    "score": 95,
+    "status": "New"
+  },
+  {
+    "id": "85",
+    "name": "Lucas Gabriel Pereira",
+    "company": "Nascimento",
+    "email": "balves@da.com",
+    "source": "Trade Show",
+    "score": 84,
+    "status": "Lost"
+  },
+  {
+    "id": "86",
+    "name": "Marina Lopes",
+    "company": "Cavalcanti",
+    "email": "sabrinada-rocha@yahoo.com.br",
+    "source": "LinkedIn",
+    "score": 75,
+    "status": "Lost"
+  },
+  {
+    "id": "87",
+    "name": "Diego Lima",
+    "company": "Moraes Nascimento S/A",
+    "email": "bsales@bol.com.br",
+    "source": "Website",
+    "score": 87,
+    "status": "Lost"
+  },
+  {
+    "id": "88",
+    "name": "Ana Júlia Costela",
+    "company": "Cardoso",
+    "email": "wmoura@ig.com.br",
+    "source": "Email Campaign",
+    "score": 98,
+    "status": "New"
+  },
+  {
+    "id": "89",
+    "name": "Daniela Duarte",
+    "company": "Campos",
+    "email": "yurida-cunha@caldeira.net",
+    "source": "Referral",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": "90",
+    "name": "Caio Duarte",
+    "company": "Correia",
+    "email": "barbosamarcos-vinicius@bol.com.br",
+    "source": "Google Ads",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": "91",
+    "name": "Luiz Miguel Freitas",
+    "company": "Souza",
+    "email": "caldeiralarissa@uol.com.br",
+    "source": "Website",
+    "score": 67,
+    "status": "Contacted"
+  },
+  {
+    "id": "92",
+    "name": "Letícia Moura",
+    "company": "da Costa",
+    "email": "carvalhoana-julia@almeida.com",
+    "source": "LinkedIn",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": "93",
+    "name": "Sr. André Duarte",
+    "company": "Cunha Campos Ltda.",
+    "email": "plopes@pires.com",
+    "source": "Google Ads",
+    "score": 67,
+    "status": "Contacted"
+  },
+  {
+    "id": "94",
+    "name": "Sra. Gabriela Cardoso",
+    "company": "Nascimento",
+    "email": "gferreira@yahoo.com.br",
+    "source": "Referral",
+    "score": 60,
+    "status": "Lost"
+  },
+  {
+    "id": "95",
+    "name": "Joana Rocha",
+    "company": "Pires",
+    "email": "barbosaeduarda@yahoo.com.br",
+    "source": "Website",
+    "score": 100,
+    "status": "Qualified"
+  },
+  {
+    "id": "96",
+    "name": "Lavínia Vieira",
+    "company": "Dias",
+    "email": "nogueiralaura@novaes.com",
+    "source": "Email Campaign",
+    "score": 89,
+    "status": "Contacted"
+  },
+  {
+    "id": "97",
+    "name": "Giovanna Caldeira",
+    "company": "Azevedo Cavalcanti e Filhos",
+    "email": "souzaluiz-gustavo@yahoo.com.br",
+    "source": "Google Ads",
+    "score": 60,
+    "status": "Lost"
+  },
+  {
+    "id": "98",
+    "name": "Bianca Silveira",
+    "company": "Dias",
+    "email": "theo79@da.br",
+    "source": "Google Ads",
+    "score": 78,
+    "status": "New"
+  },
+  {
+    "id": "99",
+    "name": "Evelyn Cunha",
+    "company": "Porto",
+    "email": "hramos@yahoo.com.br",
+    "source": "Google Ads",
+    "score": 64,
+    "status": "Lost"
+  },
+  {
+    "id": "100",
+    "name": "Ana Laura Jesus",
+    "company": "da Rosa",
+    "email": "nathanpeixoto@gmail.com",
+    "source": "Trade Show",
+    "score": 89,
+    "status": "Lost"
+  },
+  {
+    "id": "101",
+    "name": "Cauã Santos",
+    "company": "da Costa da Conceição - ME",
+    "email": "joao-lucas54@ig.com.br",
+    "source": "Trade Show",
+    "score": 88,
+    "status": "New"
+  },
+  {
+    "id": "102",
+    "name": "Marcelo Gomes",
+    "company": "Rodrigues e Filhos",
+    "email": "maria-alicealmeida@pires.com",
+    "source": "Website",
+    "score": 81,
+    "status": "Lost"
+  },
+  {
+    "id": "103",
+    "name": "Camila Vieira",
+    "company": "Mendes Costela S.A.",
+    "email": "ana-clarada-luz@freitas.com",
+    "source": "Google Ads",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": "104",
+    "name": "João Lucas Cardoso",
+    "company": "Lima",
+    "email": "alvesana-julia@gmail.com",
+    "source": "Trade Show",
+    "score": 91,
+    "status": "New"
+  },
+  {
+    "id": "105",
+    "name": "Francisco Barbosa",
+    "company": "Alves S/A",
+    "email": "trocha@almeida.com",
+    "source": "Referral",
+    "score": 68,
+    "status": "Contacted"
+  },
+  {
+    "id": "106",
+    "name": "Sarah Nogueira",
+    "company": "Ribeiro Ltda.",
+    "email": "joaquimjesus@silveira.com",
+    "source": "Website",
+    "score": 82,
+    "status": "Contacted"
+  },
+  {
+    "id": "107",
+    "name": "Bryan Correia",
+    "company": "Nascimento Moreira - EI",
+    "email": "rmartins@gmail.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "New"
+  },
+  {
+    "id": "108",
+    "name": "Catarina Vieira",
+    "company": "da Paz Aragão - EI",
+    "email": "cpinto@correia.org",
+    "source": "Google Ads",
+    "score": 64,
+    "status": "Qualified"
+  },
+  {
+    "id": "109",
+    "name": "Maria Cecília da Paz",
+    "company": "Nunes e Filhos",
+    "email": "yteixeira@castro.br",
+    "source": "LinkedIn",
+    "score": 66,
+    "status": "Qualified"
+  },
+  {
+    "id": "110",
+    "name": "Luiz Felipe Azevedo",
+    "company": "Ribeiro - EI",
+    "email": "kcorreia@fogaca.org",
+    "source": "Website",
+    "score": 82,
+    "status": "Contacted"
+  },
+  {
+    "id": "111",
+    "name": "Leonardo Teixeira",
+    "company": "Pires",
+    "email": "cunhavitor@da.br",
+    "source": "LinkedIn",
+    "score": 68,
+    "status": "New"
+  },
+  {
+    "id": "112",
+    "name": "João Felipe Viana",
+    "company": "Aragão Souza - ME",
+    "email": "araujomarina@da.br",
+    "source": "Google Ads",
+    "score": 98,
+    "status": "Qualified"
+  },
+  {
+    "id": "113",
+    "name": "Diego da Rosa",
+    "company": "Cardoso S/A",
+    "email": "pietro68@monteiro.com",
+    "source": "LinkedIn",
+    "score": 83,
+    "status": "Contacted"
+  },
+  {
+    "id": "114",
+    "name": "Ana Laura Barros",
+    "company": "Almeida",
+    "email": "portomirella@ig.com.br",
+    "source": "Email Campaign",
+    "score": 88,
+    "status": "Qualified"
+  },
+  {
+    "id": "115",
+    "name": "Gabriel da Mota",
+    "company": "das Neves da Rosa Ltda.",
+    "email": "da-motaluana@martins.br",
+    "source": "Trade Show",
+    "score": 60,
+    "status": "Lost"
+  },
+  {
+    "id": "116",
+    "name": "Heloísa Monteiro",
+    "company": "Duarte",
+    "email": "helena41@carvalho.br",
+    "source": "Google Ads",
+    "score": 66,
+    "status": "Lost"
+  },
+  {
+    "id": "117",
+    "name": "Caio da Rocha",
+    "company": "Pereira Moreira - ME",
+    "email": "gabriela32@hotmail.com",
+    "source": "Trade Show",
+    "score": 93,
+    "status": "Qualified"
+  },
+  {
+    "id": "118",
+    "name": "Nicole Duarte",
+    "company": "Costela Moura - EI",
+    "email": "esales@lopes.com",
+    "source": "Referral",
+    "score": 97,
+    "status": "Lost"
+  },
+  {
+    "id": "119",
+    "name": "Dr. Lucas Cunha",
+    "company": "Cunha",
+    "email": "mda-paz@das.br",
+    "source": "Email Campaign",
+    "score": 89,
+    "status": "Qualified"
+  },
+  {
+    "id": "120",
+    "name": "João Pedro Duarte",
+    "company": "Nunes S.A.",
+    "email": "nda-rosa@hotmail.com",
+    "source": "Trade Show",
+    "score": 67,
+    "status": "Contacted"
+  },
+  {
+    "id": "121",
+    "name": "Dra. Maria Fernanda Cardoso",
+    "company": "Carvalho",
+    "email": "rebecadas-neves@fogaca.com",
+    "source": "Referral",
+    "score": 79,
+    "status": "Qualified"
+  },
+  {
+    "id": "122",
+    "name": "Yasmin Barbosa",
+    "company": "Peixoto",
+    "email": "ipeixoto@uol.com.br",
+    "source": "LinkedIn",
+    "score": 60,
+    "status": "Lost"
+  },
+  {
+    "id": "123",
+    "name": "Pietra da Rosa",
+    "company": "Viana - EI",
+    "email": "imoura@gmail.com",
+    "source": "Google Ads",
+    "score": 92,
+    "status": "Qualified"
+  },
+  {
+    "id": "124",
+    "name": "Amanda Viana",
+    "company": "Cavalcanti",
+    "email": "manuelabarros@moura.com",
+    "source": "LinkedIn",
+    "score": 95,
+    "status": "Contacted"
+  },
+  {
+    "id": "125",
+    "name": "Benjamin Aragão",
+    "company": "Vieira",
+    "email": "luigicavalcanti@vieira.com",
+    "source": "Trade Show",
+    "score": 94,
+    "status": "Lost"
+  },
+  {
+    "id": "126",
+    "name": "Daniela Gonçalves",
+    "company": "Castro",
+    "email": "miguelpereira@bol.com.br",
+    "source": "Google Ads",
+    "score": 83,
+    "status": "New"
+  },
+  {
+    "id": "127",
+    "name": "Giovanna Gomes",
+    "company": "Duarte S.A.",
+    "email": "castroisabel@azevedo.net",
+    "source": "Website",
+    "score": 93,
+    "status": "Qualified"
+  },
+  {
+    "id": "128",
+    "name": "Luiz Otávio Ribeiro",
+    "company": "Viana",
+    "email": "clara21@lopes.br",
+    "source": "LinkedIn",
+    "score": 98,
+    "status": "Contacted"
+  },
+  {
+    "id": "129",
+    "name": "Heitor Mendes",
+    "company": "da Costa - EI",
+    "email": "emanuelly31@cunha.br",
+    "source": "LinkedIn",
+    "score": 100,
+    "status": "Qualified"
+  },
+  {
+    "id": "130",
+    "name": "Sofia Araújo",
+    "company": "Nogueira e Filhos",
+    "email": "maria-sophia44@ig.com.br",
+    "source": "Email Campaign",
+    "score": 83,
+    "status": "Contacted"
+  },
+  {
+    "id": "131",
+    "name": "Sofia Gomes",
+    "company": "Freitas Gonçalves - EI",
+    "email": "joao-vitor63@yahoo.com.br",
+    "source": "LinkedIn",
+    "score": 100,
+    "status": "New"
+  },
+  {
+    "id": "132",
+    "name": "Cauã Melo",
+    "company": "Pires S.A.",
+    "email": "barbosaagatha@nogueira.com",
+    "source": "LinkedIn",
+    "score": 86,
+    "status": "Lost"
+  },
+  {
+    "id": "133",
+    "name": "Levi Moreira",
+    "company": "Campos",
+    "email": "davi-lucas35@bol.com.br",
+    "source": "Trade Show",
+    "score": 83,
+    "status": "New"
+  },
+  {
+    "id": "134",
+    "name": "Emanuella da Mota",
+    "company": "Monteiro S.A.",
+    "email": "qsales@uol.com.br",
+    "source": "Google Ads",
+    "score": 76,
+    "status": "Contacted"
+  },
+  {
+    "id": "135",
+    "name": "Antônio Almeida",
+    "company": "Correia Rodrigues - EI",
+    "email": "jesuslavinia@uol.com.br",
+    "source": "Referral",
+    "score": 85,
+    "status": "Qualified"
+  },
+  {
+    "id": "136",
+    "name": "Luiz Gustavo da Cunha",
+    "company": "Souza Oliveira - EI",
+    "email": "thomas98@gmail.com",
+    "source": "Website",
+    "score": 99,
+    "status": "Qualified"
+  },
+  {
+    "id": "137",
+    "name": "Sr. Pietro da Mata",
+    "company": "Duarte",
+    "email": "xfernandes@hotmail.com",
+    "source": "Email Campaign",
+    "score": 74,
+    "status": "Qualified"
+  },
+  {
+    "id": "138",
+    "name": "Luiz Fernando da Mata",
+    "company": "Caldeira Ltda.",
+    "email": "almeidapedro-miguel@uol.com.br",
+    "source": "Email Campaign",
+    "score": 70,
+    "status": "New"
+  },
+  {
+    "id": "139",
+    "name": "Dr. João Pedro Silva",
+    "company": "da Cruz",
+    "email": "maria-clara70@hotmail.com",
+    "source": "Trade Show",
+    "score": 88,
+    "status": "Qualified"
+  },
+  {
+    "id": "140",
+    "name": "Raul Farias",
+    "company": "Aragão",
+    "email": "diego99@bol.com.br",
+    "source": "Referral",
+    "score": 60,
+    "status": "Qualified"
+  },
+  {
+    "id": "141",
+    "name": "Evelyn Santos",
+    "company": "Cardoso",
+    "email": "helenacastro@castro.br",
+    "source": "LinkedIn",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": "142",
+    "name": "Raquel da Mata",
+    "company": "Moreira e Filhos",
+    "email": "acarvalho@gmail.com",
+    "source": "Google Ads",
+    "score": 91,
+    "status": "Lost"
+  },
+  {
+    "id": "143",
+    "name": "Sophia da Conceição",
+    "company": "Gomes",
+    "email": "rodriguesana-beatriz@gomes.net",
+    "source": "Email Campaign",
+    "score": 94,
+    "status": "New"
+  },
+  {
+    "id": "144",
+    "name": "Ana Beatriz Almeida",
+    "company": "Correia",
+    "email": "yjesus@alves.com",
+    "source": "Email Campaign",
+    "score": 96,
+    "status": "Lost"
+  },
+  {
+    "id": "145",
+    "name": "Vitor Hugo da Costa",
+    "company": "Farias e Filhos",
+    "email": "luanamartins@lopes.br",
+    "source": "Google Ads",
+    "score": 63,
+    "status": "Lost"
+  },
+  {
+    "id": "146",
+    "name": "Julia Cardoso",
+    "company": "da Mata",
+    "email": "snascimento@duarte.com",
+    "source": "Website",
+    "score": 64,
+    "status": "New"
+  },
+  {
+    "id": "147",
+    "name": "Agatha da Cunha",
+    "company": "Barros",
+    "email": "mcorreia@alves.br",
+    "source": "Website",
+    "score": 96,
+    "status": "Lost"
+  },
+  {
+    "id": "148",
+    "name": "Srta. Sabrina Costela",
+    "company": "das Neves Castro - ME",
+    "email": "joanada-rosa@uol.com.br",
+    "source": "Email Campaign",
+    "score": 95,
+    "status": "Qualified"
+  },
+  {
+    "id": "149",
+    "name": "Sr. Danilo Peixoto",
+    "company": "da Cruz",
+    "email": "tda-mata@goncalves.com",
+    "source": "LinkedIn",
+    "score": 88,
+    "status": "New"
+  },
+  {
+    "id": "150",
+    "name": "Isabelly Cardoso",
+    "company": "Moreira Ferreira - EI",
+    "email": "zgomes@da.br",
+    "source": "LinkedIn",
+    "score": 89,
+    "status": "Contacted"
+  },
+  {
+    "id": "151",
+    "name": "Luana Rodrigues",
+    "company": "Campos Barbosa S.A.",
+    "email": "glopes@caldeira.br",
+    "source": "Referral",
+    "score": 97,
+    "status": "Contacted"
+  },
+  {
+    "id": "152",
+    "name": "Luiz Felipe Dias",
+    "company": "Campos",
+    "email": "bcavalcanti@hotmail.com",
+    "source": "Google Ads",
+    "score": 66,
+    "status": "Qualified"
+  },
+  {
+    "id": "153",
+    "name": "Pietro Lima",
+    "company": "das Neves Jesus e Filhos",
+    "email": "yda-mota@porto.com",
+    "source": "LinkedIn",
+    "score": 94,
+    "status": "New"
+  },
+  {
+    "id": "154",
+    "name": "Vitor Gabriel Barros",
+    "company": "Moura",
+    "email": "elisada-mata@silva.net",
+    "source": "Email Campaign",
+    "score": 100,
+    "status": "Qualified"
+  },
+  {
+    "id": "155",
+    "name": "Sr. Thomas da Luz",
+    "company": "Caldeira",
+    "email": "pereiralorenzo@bol.com.br",
+    "source": "Google Ads",
+    "score": 76,
+    "status": "New"
+  },
+  {
+    "id": "156",
+    "name": "Dra. Manuela Porto",
+    "company": "Almeida da Cruz - EI",
+    "email": "csales@goncalves.net",
+    "source": "Google Ads",
+    "score": 91,
+    "status": "Qualified"
+  },
+  {
+    "id": "157",
+    "name": "Srta. Ana Laura da Costa",
+    "company": "Freitas Campos S/A",
+    "email": "oliveirajoao-gabriel@da.br",
+    "source": "LinkedIn",
+    "score": 86,
+    "status": "Lost"
+  },
+  {
+    "id": "158",
+    "name": "Ana Vitória Azevedo",
+    "company": "das Neves",
+    "email": "benjamin50@uol.com.br",
+    "source": "Email Campaign",
+    "score": 97,
+    "status": "Contacted"
+  },
+  {
+    "id": "159",
+    "name": "Joaquim Monteiro",
+    "company": "Vieira - ME",
+    "email": "portoamanda@da.com",
+    "source": "LinkedIn",
+    "score": 68,
+    "status": "New"
+  },
+  {
+    "id": "160",
+    "name": "Alexandre Ribeiro",
+    "company": "Novaes Rezende Ltda.",
+    "email": "lais38@gmail.com",
+    "source": "Referral",
+    "score": 94,
+    "status": "Contacted"
+  },
+  {
+    "id": "161",
+    "name": "Bernardo Costela",
+    "company": "Nascimento",
+    "email": "lucas-gabriel97@carvalho.com",
+    "source": "Referral",
+    "score": 68,
+    "status": "Contacted"
+  },
+  {
+    "id": "162",
+    "name": "Natália Monteiro",
+    "company": "Oliveira - EI",
+    "email": "stellaalves@uol.com.br",
+    "source": "Website",
+    "score": 84,
+    "status": "Qualified"
+  },
+  {
+    "id": "163",
+    "name": "Francisco Gomes",
+    "company": "da Paz - EI",
+    "email": "da-matacamila@uol.com.br",
+    "source": "Referral",
+    "score": 84,
+    "status": "Lost"
+  },
+  {
+    "id": "164",
+    "name": "Dra. Fernanda Correia",
+    "company": "Gonçalves Silva - EI",
+    "email": "vicenteda-cruz@gmail.com",
+    "source": "Website",
+    "score": 87,
+    "status": "Lost"
+  },
+  {
+    "id": "165",
+    "name": "Benício Moura",
+    "company": "Fernandes Monteiro - ME",
+    "email": "xsantos@lopes.br",
+    "source": "Email Campaign",
+    "score": 70,
+    "status": "Qualified"
+  },
+  {
+    "id": "166",
+    "name": "Juan Novaes",
+    "company": "da Mata",
+    "email": "alicelima@nascimento.com",
+    "source": "Trade Show",
+    "score": 94,
+    "status": "Qualified"
+  },
+  {
+    "id": "167",
+    "name": "Giovanna Silva",
+    "company": "da Costa Barros S.A.",
+    "email": "juliananascimento@yahoo.com.br",
+    "source": "LinkedIn",
+    "score": 61,
+    "status": "Qualified"
+  },
+  {
+    "id": "168",
+    "name": "Breno Rocha",
+    "company": "Vieira - EI",
+    "email": "vitormoura@hotmail.com",
+    "source": "Referral",
+    "score": 90,
+    "status": "New"
+  },
+  {
+    "id": "169",
+    "name": "Luna Rezende",
+    "company": "Campos da Mata - EI",
+    "email": "juliacardoso@ribeiro.com",
+    "source": "Website",
+    "score": 84,
+    "status": "Qualified"
+  },
+  {
+    "id": "170",
+    "name": "Maria Clara Oliveira",
+    "company": "Peixoto e Filhos",
+    "email": "nmendes@gmail.com",
+    "source": "LinkedIn",
+    "score": 100,
+    "status": "New"
+  },
+  {
+    "id": "171",
+    "name": "Sr. Murilo Pinto",
+    "company": "Cavalcanti Jesus - EI",
+    "email": "maria-sophia69@cardoso.com",
+    "source": "Email Campaign",
+    "score": 72,
+    "status": "Lost"
+  },
+  {
+    "id": "172",
+    "name": "Sra. Juliana Duarte",
+    "company": "Barbosa",
+    "email": "maria-fernanda02@rodrigues.br",
+    "source": "LinkedIn",
+    "score": 81,
+    "status": "New"
+  },
+  {
+    "id": "173",
+    "name": "Marina Pires",
+    "company": "Castro",
+    "email": "asouza@uol.com.br",
+    "source": "Website",
+    "score": 85,
+    "status": "Qualified"
+  },
+  {
+    "id": "174",
+    "name": "Sr. Bruno das Neves",
+    "company": "da Luz da Luz S/A",
+    "email": "sabrinanovaes@moreira.br",
+    "source": "Referral",
+    "score": 87,
+    "status": "New"
+  },
+  {
+    "id": "175",
+    "name": "Letícia Rezende",
+    "company": "Santos",
+    "email": "rebecada-costa@moreira.com",
+    "source": "Website",
+    "score": 89,
+    "status": "Qualified"
+  },
+  {
+    "id": "176",
+    "name": "Cauã da Conceição",
+    "company": "Barbosa - ME",
+    "email": "vicenteda-paz@bol.com.br",
+    "source": "LinkedIn",
+    "score": 72,
+    "status": "Qualified"
+  },
+  {
+    "id": "177",
+    "name": "Breno da Luz",
+    "company": "da Luz Santos S/A",
+    "email": "emanuella65@gmail.com",
+    "source": "Trade Show",
+    "score": 62,
+    "status": "New"
+  },
+  {
+    "id": "178",
+    "name": "André Souza",
+    "company": "Aragão",
+    "email": "vcarvalho@cunha.br",
+    "source": "LinkedIn",
+    "score": 69,
+    "status": "Qualified"
+  },
+  {
+    "id": "179",
+    "name": "Maria Eduarda da Paz",
+    "company": "Viana e Filhos",
+    "email": "pedro-henriqueda-cunha@gmail.com",
+    "source": "LinkedIn",
+    "score": 68,
+    "status": "Qualified"
+  },
+  {
+    "id": "180",
+    "name": "Diego Correia",
+    "company": "Porto S.A.",
+    "email": "emillymoura@mendes.br",
+    "source": "Email Campaign",
+    "score": 97,
+    "status": "Qualified"
+  },
+  {
+    "id": "181",
+    "name": "Bianca Moraes",
+    "company": "Moraes Ltda.",
+    "email": "tmelo@gmail.com",
+    "source": "Website",
+    "score": 76,
+    "status": "Lost"
+  },
+  {
+    "id": "182",
+    "name": "Valentina da Rocha",
+    "company": "Lima Silva S/A",
+    "email": "qribeiro@ig.com.br",
+    "source": "Google Ads",
+    "score": 96,
+    "status": "Qualified"
+  },
+  {
+    "id": "183",
+    "name": "João Guilherme Cardoso",
+    "company": "Oliveira S.A.",
+    "email": "kaiquemelo@costela.net",
+    "source": "Google Ads",
+    "score": 77,
+    "status": "Contacted"
+  },
+  {
+    "id": "184",
+    "name": "Caroline Sales",
+    "company": "Jesus S/A",
+    "email": "wlopes@ig.com.br",
+    "source": "Referral",
+    "score": 68,
+    "status": "Contacted"
+  },
+  {
+    "id": "185",
+    "name": "Bernardo Pereira",
+    "company": "Farias da Cunha - ME",
+    "email": "stellafarias@bol.com.br",
+    "source": "Website",
+    "score": 78,
+    "status": "Contacted"
+  },
+  {
+    "id": "186",
+    "name": "Ana Sophia da Rosa",
+    "company": "da Cruz",
+    "email": "luiz-miguel56@hotmail.com",
+    "source": "Trade Show",
+    "score": 75,
+    "status": "Lost"
+  },
+  {
+    "id": "187",
+    "name": "Elisa Souza",
+    "company": "Costa - EI",
+    "email": "lucasvieira@yahoo.com.br",
+    "source": "Trade Show",
+    "score": 76,
+    "status": "Contacted"
+  },
+  {
+    "id": "188",
+    "name": "Dra. Helena Ferreira",
+    "company": "Caldeira Campos S.A.",
+    "email": "zfernandes@da.br",
+    "source": "Referral",
+    "score": 70,
+    "status": "New"
+  },
+  {
+    "id": "189",
+    "name": "Gabriel Cardoso",
+    "company": "da Cunha Mendes S/A",
+    "email": "ccosta@uol.com.br",
+    "source": "Website",
+    "score": 85,
+    "status": "Lost"
+  },
+  {
+    "id": "190",
+    "name": "Heloísa Cardoso",
+    "company": "da Mota",
+    "email": "joao44@vieira.br",
+    "source": "LinkedIn",
+    "score": 63,
+    "status": "Qualified"
+  },
+  {
+    "id": "191",
+    "name": "Nina Monteiro",
+    "company": "Nascimento",
+    "email": "vitorda-mota@hotmail.com",
+    "source": "Trade Show",
+    "score": 98,
+    "status": "Lost"
+  },
+  {
+    "id": "192",
+    "name": "Ana Júlia Alves",
+    "company": "Barbosa - ME",
+    "email": "andre68@uol.com.br",
+    "source": "Referral",
+    "score": 80,
+    "status": "Contacted"
+  },
+  {
+    "id": "193",
+    "name": "Beatriz Gonçalves",
+    "company": "Souza Farias S.A.",
+    "email": "avieira@yahoo.com.br",
+    "source": "Website",
+    "score": 67,
+    "status": "Qualified"
+  },
+  {
+    "id": "194",
+    "name": "Igor da Costa",
+    "company": "Ribeiro",
+    "email": "mendesmanuela@ig.com.br",
+    "source": "Google Ads",
+    "score": 65,
+    "status": "Qualified"
+  },
+  {
+    "id": "195",
+    "name": "Paulo Lima",
+    "company": "Ribeiro",
+    "email": "fernandarodrigues@costa.net",
+    "source": "Referral",
+    "score": 77,
+    "status": "New"
+  },
+  {
+    "id": "196",
+    "name": "Luiz Fernando Martins",
+    "company": "Ramos Jesus - ME",
+    "email": "freitasmarina@caldeira.br",
+    "source": "Trade Show",
+    "score": 79,
+    "status": "Contacted"
+  },
+  {
+    "id": "197",
+    "name": "Yuri da Costa",
+    "company": "Rezende Cavalcanti e Filhos",
+    "email": "yda-costa@hotmail.com",
+    "source": "LinkedIn",
+    "score": 67,
+    "status": "Contacted"
+  },
+  {
+    "id": "198",
+    "name": "Natália Pinto",
+    "company": "Gomes Fernandes - EI",
+    "email": "ocorreia@hotmail.com",
+    "source": "Referral",
+    "score": 89,
+    "status": "Lost"
+  },
+  {
+    "id": "199",
+    "name": "Gabriel Moura",
+    "company": "Porto Cavalcanti e Filhos",
+    "email": "eloahteixeira@silveira.org",
+    "source": "Google Ads",
+    "score": 100,
+    "status": "Qualified"
+  },
+  {
+    "id": "200",
+    "name": "Anthony Campos",
+    "company": "Gonçalves",
+    "email": "qda-paz@da.br",
+    "source": "Google Ads",
+    "score": 92,
+    "status": "New"
+  }
+]
